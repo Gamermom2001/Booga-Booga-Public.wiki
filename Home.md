@@ -1,0 +1,3 @@
+Welcome to the Booga-Booga-Official wiki!
+
+We're a game community website about the Official Booga Booga game that only the administrators can build and maintain. However, you the community will benefit by accurate game details, usable information, planned update intel, and a new blog that everyone can enjoy. We will have links to other media sources affiliated with the official game, and a gallery of art, subject to copyright, created by our famous Booga artists and modelers!
